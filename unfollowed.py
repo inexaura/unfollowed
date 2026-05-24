@@ -3,7 +3,7 @@
 # returns: list of users from text file
 def read_users(f_name):
     users = []
-    with open(f_name, 'r') as f_in:
+    with open(f_name, 'r', encoding='utf-8') as f_in:
         for line in f_in:
             users.append(line.strip('\n'))
 
